@@ -115,31 +115,4 @@ During this project, I learned:
 
 ---
 
-## 🔧 Future Improvements
 
-* 📡 Fetch real-time stock prices using APIs
-* 🖥️ Build a GUI using Tkinter or PyQt
-* 🌐 Convert into a web app using Flask/Django
-* 📈 Add profit/loss tracking
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork this repo and submit a pull request.
-
----
-
-## 📬 Contact
-
-If you have any suggestions or feedback, feel free to reach out!
-
----
-
-## ⭐ Acknowledgement
-
-This project was developed as part of my **internship practice** to enhance my Python programming skills.
-
----
-
-⭐ *If you found this helpful, consider giving it a star!*
